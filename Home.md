@@ -55,7 +55,7 @@ Bilinear filtering: Textures will use standard PC-style bilinear filtering.
 Variable: mupen64plus-MultiSampling  
 Possible values: **0**, 2, 4, 8, 16  
 Not present in Android Mupen64plus GLES 2.0.
-Enable/Disable MultiSampling (0=off, 2,4,8,16=quality).
+Enable/Disable MultiSampling Anti-aliasing (0=off, 2,4,8,16=quality).
 
 **Framebuffer Emulation**  
 Variable: mupen64plus-EnableFBEmulation  
